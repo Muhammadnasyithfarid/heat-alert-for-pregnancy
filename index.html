@@ -1,0 +1,1071 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Video interaktif Heat Alert for Pregnancy</title>
+<meta name="claude:search" content="Video interaktif bernarasi suara yang memandu pemakaian website Heat Alert for Pregnancy di HP: halaman depan, membuat akun, semua menu ibu hamil, dan panel admin bidan. Layar HP berisi tangkapan layar asli dengan penanda ketukan dan sorotan, subtitle, daftar bab, serta kuis singkat di akhir. Mirip video tutorial aplikasi atau walkthrough produk.">
+<meta name="color-scheme" content="dark">
+<style>
+@font-face{font-family:"Bricolage";src:url("fonts/bricolage-grotesque-latin-standard-normal.woff2") format("woff2-variations");font-weight:200 800;font-stretch:75% 100%;font-display:swap}
+@font-face{font-family:"Jakarta";src:url("fonts/plus-jakarta-sans-latin-wght-normal.woff2") format("woff2-variations");font-weight:200 800;font-display:swap}
+:root{color-scheme:dark;--navy:#0a1a3a;--deep:#060f24;--ink:#f2f5fb;--mute:#a9b8d4;--line:rgba(255,255,255,.13);--or:#ee7b1e;--or2:#ffb36b;--ok:#2bb673;--pw:320px;--b:9px;--sc:.6}
+*{box-sizing:border-box;min-width:0}
+html,body{height:100%}
+body{margin:0;background:var(--deep);color:var(--ink);font:16px/1.5 Jakarta,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;overflow:hidden;-webkit-tap-highlight-color:transparent}
+button{font:inherit;color:inherit;cursor:pointer}
+button:focus-visible,a:focus-visible{outline:3px solid var(--or2);outline-offset:2px}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+#app{position:relative;height:100vh;height:100svh;display:grid;grid-template-rows:auto minmax(0,1fr) auto;
+  background:radial-gradient(60% 45% at 30% 35%,rgba(238,123,30,.16),transparent 70%),radial-gradient(50% 40% at 75% 70%,rgba(43,182,115,.10),transparent 70%),linear-gradient(160deg,#0b1d42,#060f24 70%);
+  padding:env(safe-area-inset-top) env(safe-area-inset-right) 0 env(safe-area-inset-left)}
+#app::before{content:"";position:absolute;inset:0;pointer-events:none;opacity:.22;
+  background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='600' height='600' viewBox='0 0 600 600'%3E%3Cg fill='none' stroke='%23ffffff' stroke-opacity='.35'%3E%3Cpath d='M300 120c120 0 210 70 210 180s-90 190-210 190S80 410 90 300s90-180 210-180z'/%3E%3Cpath d='M300 170c90 0 160 55 160 130s-70 140-160 140-155-60-150-140 60-130 150-130z'/%3E%3Cpath d='M300 220c60 0 105 35 105 80s-45 90-105 90-100-40-100-90 40-80 100-80z'/%3E%3Cpath d='M300 60c160 0 270 95 270 240S440 545 300 545 25 450 35 300 140 60 300 60z'/%3E%3C/g%3E%3C/svg%3E") center/900px no-repeat}
+.top{position:relative;display:flex;align-items:center;gap:10px;padding:10px 14px 6px}
+.logo{width:34px;height:34px;flex:none}
+.brand{display:flex;flex-direction:column;line-height:1.15}
+.brand b{font-family:Bricolage,Jakarta,sans-serif;font-weight:700;font-size:17px;letter-spacing:-.01em}
+.brand span{font-size:12.5px;color:var(--mute)}
+.top .grow{flex:1}
+.pill{display:inline-flex;align-items:center;gap:7px;height:40px;padding:0 14px;border-radius:20px;border:1px solid var(--line);background:rgba(255,255,255,.06);font-size:14px;font-weight:600}
+.pill svg{width:18px;height:18px}
+.pill:hover{background:rgba(255,255,255,.12)}
+</style>
+<div id="app">
+  <header class="top">
+    <svg class="logo" viewBox="0 0 48 48" aria-hidden="true"><rect width="48" height="48" rx="14" fill="#0a1a3a" stroke="rgba(255,255,255,.25)"/><circle cx="24" cy="20.5" r="8" fill="none" stroke="#fff" stroke-width="3"/><path d="M10.5 33c2.25-1.7 4.5-1.7 6.75 0s4.5 1.7 6.75 0 4.5-1.7 6.75 0 4.5 1.7 6.75 0" fill="none" stroke="#fff" stroke-width="2.7" stroke-linecap="round"/><path d="M15.5 39c1.85-1.35 3.7-1.35 5.55 0s3.7 1.35 5.55 0 3.7-1.35 5.55 0" fill="none" stroke="#fff" stroke-opacity=".55" stroke-width="2.4" stroke-linecap="round"/><circle cx="35.5" cy="11.5" r="4.2" fill="#ee7b1e" stroke="#0a1a3a" stroke-width="2"/></svg>
+    <div class="brand"><b>Heat Alert for Pregnancy</b><span>Panduan memakai website di HP</span></div>
+    <div class="grow"></div>
+    <button class="pill" id="bToc" aria-label="Daftar isi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M8 6h13M8 12h13M8 18h13M3.5 6h.01M3.5 12h.01M3.5 18h.01"/></svg><span class="tocl">Daftar isi</span></button>
+  </header>
+
+<style>
+.stage{position:relative;display:grid;grid-template-columns:auto minmax(0,560px);justify-content:center;align-items:center;gap:40px;padding:6px 20px;min-height:0}
+body:not(.wide) .stage{grid-template-columns:minmax(0,1fr);grid-template-rows:minmax(0,1fr) auto;justify-items:center;gap:8px;padding:2px 12px}
+.phonebox{display:flex;align-items:center;justify-content:center;min-height:0;height:100%}
+.phone{position:relative;width:var(--pw);padding:var(--b);border-radius:calc(var(--pw)*.13);background:linear-gradient(150deg,#3a4660,#121a2b 45%,#05080f);box-shadow:0 0 0 1px rgba(255,255,255,.16) inset,0 30px 60px -20px rgba(0,0,0,.7),0 0 0 calc(var(--b)*.35) #1b2436}
+.phone::before{content:"";position:absolute;right:calc(var(--b)*-.45);top:22%;width:calc(var(--b)*.45);height:12%;border-radius:0 3px 3px 0;background:#1b2436}
+.screen{position:relative;width:calc(var(--pw) - 2*var(--b));height:calc((var(--pw) - 2*var(--b))*1.928);border-radius:calc(var(--pw)*.1);overflow:hidden;background:#fff;isolation:isolate}
+.canvas{position:absolute;left:0;top:0;width:500px;height:964px;transform:scale(var(--sc));transform-origin:0 0}
+.sbar{position:absolute;left:0;top:0;width:500px;height:28px;background:#fff;display:flex;align-items:center;justify-content:space-between;padding:0 26px 0 34px;color:#0d1b33;font:700 15px Jakarta,sans-serif;z-index:3}
+.sbar .ic{display:flex;gap:7px;align-items:center}
+.island{position:absolute;left:50%;top:6px;width:110px;height:24px;margin-left:-55px;border-radius:14px;background:#05080f;z-index:4}
+.ubar{position:absolute;left:0;top:28px;width:500px;height:40px;background:#fff;border-bottom:1px solid #e4e8ef;z-index:3;display:flex;align-items:center;gap:10px;padding:0 14px}
+.ubar .u{flex:1;height:30px;border-radius:15px;background:#eef1f5;display:flex;align-items:center;gap:8px;padding:0 14px;font:500 15px Jakarta,sans-serif;color:#2a3a55;white-space:nowrap;overflow:hidden}
+.ubar .u i{font-style:normal;color:#7a879c;overflow:hidden;text-overflow:ellipsis}
+.ubar .tabs{width:22px;height:22px;border:2px solid #3b4a63;border-radius:5px;font:700 11px/18px Jakarta;text-align:center;color:#3b4a63}
+.view{position:absolute;left:0;top:68px;width:500px;height:896px;overflow:hidden;background:#f3f6fb}
+.cam{position:absolute;left:0;top:-4px;width:500px;height:900px;transition:transform .9s cubic-bezier(.3,.7,.2,1);transform-origin:250px 450px}
+.cam img{position:absolute;left:0;top:0;width:500px;height:900px;display:block;transition:opacity .4s ease;user-select:none;-webkit-user-drag:none}
+.cam img.back{opacity:0}
+.ov{position:absolute;left:0;top:0;width:500px;height:900px;pointer-events:none}
+.ov .dim{fill:rgba(5,12,30,.5);fill-rule:evenodd;transition:opacity .35s}
+.ov .ol{fill:none;stroke:var(--or);stroke-width:4;filter:drop-shadow(0 0 6px rgba(238,123,30,.8));animation:olin .45s ease-out both}
+@keyframes olin{from{opacity:0;transform:scale(1.04)}to{opacity:1;transform:none}}
+.ov .ol{transform-box:fill-box;transform-origin:center}
+.tap{position:absolute;width:62px;height:62px;margin:-31px 0 0 -31px;border-radius:50%;background:rgba(238,123,30,.25);border:3px solid #fff;box-shadow:0 0 0 3px var(--or),0 8px 20px rgba(0,0,0,.35);animation:press .8s ease-out both;pointer-events:none}
+.tap::after{content:"";position:absolute;inset:-6px;border-radius:50%;border:3px solid var(--or);animation:ring 1.5s ease-out .4s infinite}
+@keyframes press{0%{transform:scale(1.7);opacity:0}45%{transform:scale(.82);opacity:1}70%{transform:scale(1.06)}100%{transform:scale(1)}}
+@keyframes ring{0%{transform:scale(1);opacity:.9}100%{transform:scale(2.1);opacity:0}}
+.lab{position:absolute;max-width:400px;padding:9px 14px;border-radius:14px;background:#0a1a3a;color:#fff;font:700 19px/1.25 Jakarta,sans-serif;box-shadow:0 10px 24px rgba(5,12,30,.35);animation:labin .35s ease-out both;pointer-events:none;white-space:normal}
+.lab::before{content:"";display:inline-block;width:10px;height:10px;border-radius:50%;background:var(--or);margin-right:8px;vertical-align:1px}
+@keyframes labin{from{opacity:0;translate:0 8px}to{opacity:1;translate:0 0}}
+.dot{position:absolute;width:44px;height:44px;margin:-22px 0 0 -22px;border-radius:50%;border:3px solid #fff;background:var(--or);color:#fff;font:800 19px/38px Jakarta,sans-serif;text-align:center;box-shadow:0 6px 16px rgba(0,0,0,.35);animation:dotp 1.6s ease-in-out infinite;padding:0}
+@keyframes dotp{50%{box-shadow:0 0 0 10px rgba(238,123,30,.25),0 6px 16px rgba(0,0,0,.35)}}
+.wait{position:absolute;left:50%;bottom:24px;translate:-50% 0;padding:8px 16px;border-radius:20px;background:rgba(10,26,58,.88);color:#fff;font:600 17px Jakarta,sans-serif;opacity:0;transition:opacity .3s;pointer-events:none}
+.wait.on{opacity:1}
+.hint{position:absolute;left:50%;top:14px;translate:-50% 0;display:flex;align-items:center;gap:8px;padding:9px 16px;border-radius:22px;background:rgba(10,26,58,.9);color:#ffd2a8;font:700 18px Jakarta,sans-serif;white-space:nowrap;opacity:0;transition:opacity .3s;pointer-events:none;box-shadow:0 8px 20px rgba(0,0,0,.3)}
+.hint.on{opacity:1}
+</style>
+  <main class="stage">
+    <div class="phonebox">
+      <div class="phone" id="phone">
+        <div class="screen">
+          <div class="canvas">
+            <div class="sbar"><span>14.30</span><span class="ic"><svg width="20" height="13" viewBox="0 0 20 13" fill="#0d1b33"><rect x="0" y="9" width="3.5" height="4" rx="1"/><rect x="5.5" y="6" width="3.5" height="7" rx="1"/><rect x="11" y="3" width="3.5" height="10" rx="1"/><rect x="16.5" y="0" width="3.5" height="13" rx="1"/></svg><svg width="18" height="13" viewBox="0 0 18 13" fill="none" stroke="#0d1b33" stroke-width="2.2" stroke-linecap="round"><path d="M1.5 4.5a11 11 0 0 1 15 0M4.5 7.7a6.5 6.5 0 0 1 9 0"/><circle cx="9" cy="11" r="1.4" fill="#0d1b33" stroke="none"/></svg><svg width="28" height="13" viewBox="0 0 28 13"><rect x=".8" y=".8" width="23" height="11.4" rx="3.2" fill="none" stroke="#0d1b33" stroke-width="1.6"/><rect x="3" y="3" width="15" height="7" rx="1.6" fill="#0d1b33"/><rect x="25.3" y="4.3" width="2" height="4.4" rx="1" fill="#0d1b33"/></svg></span></div>
+            <div class="island"></div>
+            <div class="ubar"><div class="u"><svg width="13" height="15" viewBox="0 0 13 15" fill="#3b4a63"><path d="M2.5 6.5V4.8a4 4 0 0 1 8 0v1.7h.6c.8 0 1.4.6 1.4 1.4v5.2c0 .8-.6 1.4-1.4 1.4H1.9c-.8 0-1.4-.6-1.4-1.4V7.9c0-.8.6-1.4 1.4-1.4zm1.8 0h4.4V4.8a2.2 2.2 0 0 0-4.4 0z"/></svg><span>heatalertforpregnancy.site.je</span><i id="upath"></i></div><div class="tabs">2</div><svg width="5" height="20" viewBox="0 0 5 20" fill="#3b4a63"><circle cx="2.5" cy="3" r="2.2"/><circle cx="2.5" cy="10" r="2.2"/><circle cx="2.5" cy="17" r="2.2"/></svg></div>
+            <div class="view">
+              <div class="cam" id="cam">
+                <img id="imA" alt="" decoding="async">
+                <img id="imB" class="back" alt="" decoding="async">
+                <svg class="ov" id="ov" viewBox="0 0 500 900"><path class="dim" id="dim" d="" style="opacity:0"/><g id="ols"></g></svg>
+                <div id="hs"></div>
+              </div>
+              <div class="wait" id="wait">Menyiapkan suara…</div>
+              <div class="hint" id="hint"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M9 11V5.5a2 2 0 0 1 4 0V11m0-1.5a2 2 0 0 1 4 0V12m0-1a2 2 0 0 1 4 0v4a7 7 0 0 1-7 7h-1.5a6 6 0 0 1-5-2.7L3 16a2 2 0 0 1 3.2-2.4L9 16"/></svg><span>Dijeda · ketuk titik oranye</span></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+<style>
+.side{display:flex;flex-direction:column;gap:10px;max-width:560px;width:100%}
+.kick{display:flex;align-items:center;gap:10px;font-size:13.5px;color:var(--mute);font-weight:600}
+.kick .ch{color:var(--or2)}
+.side h2{margin:0;font:700 34px/1.08 Bricolage,Jakarta,sans-serif;letter-spacing:-.015em}
+.caps{display:flex;flex-direction:column;gap:8px;font-size:19px;line-height:1.5}
+.caps p{margin:0;color:rgba(242,245,251,.42);transition:color .3s}
+.caps p.on{color:var(--ink)}
+.caps p.on::before{content:"";display:inline-block;width:4px;height:1em;margin-right:10px;border-radius:2px;background:var(--or);vertical-align:-.12em}
+.note{font-size:13.5px;color:var(--mute);border:1px solid var(--line);border-radius:12px;padding:8px 12px;display:none}
+.note.on{display:block}
+body:not(.wide) .side{max-width:640px;gap:4px;text-align:left}
+body:not(.wide) .side h2{font-size:19px;line-height:1.2}
+body:not(.wide) .kick{font-size:12px}
+body:not(.wide) .caps{font-size:16px;line-height:1.45;min-height:4.35em}
+body:not(.wide) .caps p:not(.on){display:none}
+body:not(.wide) .caps p.on::before{display:none}
+</style>
+    <aside class="side" id="side">
+      <div class="kick"><span class="ch" id="chap"></span><span id="cnt"></span></div>
+      <h2 id="stitle"></h2>
+      <div class="caps" id="caps" aria-live="polite"></div>
+      <div class="note" id="note"></div>
+    </aside>
+  </main>
+
+<style>
+.ctl{position:relative;padding:6px 14px calc(10px + env(safe-area-inset-bottom))}
+.tl{display:flex;align-items:center;gap:2px;height:22px;cursor:pointer;touch-action:manipulation}
+.tl .seg{position:relative;height:6px;border-radius:2px;background:rgba(255,255,255,.16);overflow:hidden;flex-basis:0}
+.tl .seg.gap{margin-left:7px}
+.tl .seg i{position:absolute;inset:0 auto 0 0;width:0;background:var(--or)}
+.tl .seg.cur{height:9px;background:rgba(255,255,255,.28)}
+.tl:hover .seg{height:9px}
+.row{display:flex;align-items:center;gap:6px;margin-top:4px}
+.ib{width:44px;height:44px;border-radius:22px;border:0;background:transparent;display:inline-flex;align-items:center;justify-content:center;flex:none}
+.ib:hover{background:rgba(255,255,255,.1)}
+.ib svg{width:24px;height:24px}
+.ib.big{width:56px;height:56px;border-radius:28px;background:var(--or);color:#fff;box-shadow:0 8px 22px -6px rgba(238,123,30,.7)}
+.ib.big:hover{background:#f68a2f}
+.ib.big svg{width:28px;height:28px}
+.ib.txt{width:auto;padding:0 12px;font-weight:700;font-size:15px}
+.tm{font-size:13.5px;color:var(--mute);font-variant-numeric:tabular-nums;margin-left:6px;white-space:nowrap}
+.row .grow{flex:1}
+@media (max-width:620px){.tl{gap:1px}.tl .seg.gap{margin-left:4px}}
+@media (max-width:520px){.row{gap:2px}.ib{width:40px;height:44px}.tm{display:none}.ib.big{width:52px;height:52px}.tocl{display:none}}
+</style>
+  <div class="ctl">
+    <div class="tl" id="tl" role="slider" aria-label="Posisi video" tabindex="0"></div>
+    <div class="row">
+      <button class="ib" id="bPrev" aria-label="Adegan sebelumnya"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M6 5h2.2v14H6zM20 5.6v12.8c0 .8-.9 1.3-1.6.8L9 13.1a1.3 1.3 0 0 1 0-2.2l9.4-6.1c.7-.5 1.6 0 1.6.8z"/></svg></button>
+      <button class="ib big" id="bPlay" aria-label="Putar"><svg id="icPlay" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5.2v13.6c0 .9 1 1.4 1.7.9l10.2-6.8c.6-.4.6-1.4 0-1.8L9.7 4.3C9 3.8 8 4.3 8 5.2z"/></svg><svg id="icPause" viewBox="0 0 24 24" fill="currentColor" style="display:none"><rect x="6" y="4.5" width="4.2" height="15" rx="1.3"/><rect x="13.8" y="4.5" width="4.2" height="15" rx="1.3"/></svg></button>
+      <button class="ib" id="bNext" aria-label="Adegan berikutnya"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M15.8 5H18v14h-2.2zM4 5.6v12.8c0 .8.9 1.3 1.6.8l9.4-6.1a1.3 1.3 0 0 0 0-2.2L5.6 4.8C4.9 4.3 4 4.8 4 5.6z"/></svg></button>
+      <span class="tm" id="tm"></span>
+      <span class="grow"></span>
+      <button class="ib" id="bSnd" aria-label="Matikan suara"><svg id="icSnd" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M11 5 6 9H3v6h3l5 4z" fill="currentColor"/><path id="wv" d="M15.5 8.5a5 5 0 0 1 0 7M18.5 5.5a9 9 0 0 1 0 13"/><path id="mx" d="M16 9l6 6M22 9l-6 6" style="display:none"/></svg></button>
+      <button class="ib txt" id="bRate" aria-label="Kecepatan narasi">1×</button>
+      <button class="ib" id="bFs" aria-label="Layar penuh"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"/></svg></button>
+    </div>
+  </div>
+
+<style>
+.layer{position:absolute;inset:0;z-index:20;display:none;align-items:center;justify-content:center;padding:18px;background:rgba(4,10,24,.72);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px)}
+.layer.on{display:flex}
+.card{width:min(560px,100%);max-height:100%;overflow:auto;border-radius:24px;background:linear-gradient(170deg,#102552,#0a1a3a 60%);border:1px solid var(--line);box-shadow:0 30px 80px -20px rgba(0,0,0,.8);padding:26px}
+.card h1{margin:6px 0 8px;font:700 clamp(30px,6vw,44px)/1.04 Bricolage,Jakarta,sans-serif;letter-spacing:-.02em}
+.card p{margin:0 0 12px;color:#d6dff0}
+.meta{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0 18px}
+.meta span{font-size:13px;font-weight:700;padding:5px 11px;border-radius:999px;background:rgba(255,255,255,.08);border:1px solid var(--line)}
+.lv{display:flex;height:8px;border-radius:4px;overflow:hidden;margin:4px 0 16px}
+.lv i{flex:1}
+.btns{display:flex;flex-wrap:wrap;gap:10px}
+.btn{min-height:48px;padding:0 20px;border-radius:24px;border:1px solid var(--line);background:rgba(255,255,255,.08);font-weight:700;font-size:16px;display:inline-flex;align-items:center;gap:9px}
+.btn.pri{background:var(--or);border-color:var(--or);color:#fff;box-shadow:0 10px 26px -8px rgba(238,123,30,.8)}
+.btn svg{width:20px;height:20px}
+.vinfo{margin-top:14px;font-size:13.5px;color:var(--mute);display:flex;gap:8px;align-items:flex-start}
+.vinfo svg{flex:none;margin-top:2px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
+.chips button{border:1px solid var(--line);background:transparent;border-radius:999px;padding:7px 12px;font-size:13.5px;font-weight:600;color:#d6dff0}
+.chips button:hover{background:rgba(255,255,255,.08)}
+.drawer{position:absolute;z-index:25;top:0;right:0;bottom:0;width:min(420px,100%);background:#0b1b3d;border-left:1px solid var(--line);transform:translateX(105%);transition:transform .3s ease;display:flex;flex-direction:column;box-shadow:-20px 0 60px rgba(0,0,0,.5)}
+.drawer.on{transform:none}
+.drawer header{display:flex;align-items:center;justify-content:space-between;padding:16px 16px 8px}
+.drawer header b{font:700 22px Bricolage,Jakarta,sans-serif}
+.toc{overflow:auto;padding:0 10px 24px}
+.toc h3{margin:16px 8px 6px;font-size:13px;color:var(--or2);font-weight:700}
+.toc button{display:flex;width:100%;align-items:center;gap:10px;text-align:left;border:0;background:transparent;border-radius:12px;padding:9px 10px;font-size:15px;color:#d6dff0}
+.toc button:hover{background:rgba(255,255,255,.07)}
+.toc button.cur{background:rgba(238,123,30,.18);color:#fff}
+.toc button .n{flex:none;width:28px;height:28px;border-radius:14px;border:1px solid var(--line);display:inline-flex;align-items:center;justify-content:center;font-size:12.5px;font-weight:700}
+.toc button.seen .n{background:var(--ok);border-color:var(--ok);color:#06210f}
+</style>
+  <div class="layer on" id="cover">
+    <div class="card">
+      <div class="kick"><span class="ch">Video interaktif · narasi suara</span></div>
+      <h1>Cara memakai Heat Alert for Pregnancy di HP</h1>
+      <p>Penjelasan singkat isi website, cara membuat akun, semua menu untuk ibu hamil, dan panel admin untuk bidan. Semua layar diambil langsung dari website dalam tampilan HP saat uji coba 18 Desember 2026.</p>
+      <div class="lv" aria-hidden="true"><i style="background:#2bb673"></i><i style="background:#e5a50a"></i><i style="background:#ef7d1f"></i><i style="background:#d93a34"></i><i style="background:#9e1538"></i></div>
+      <div class="meta" id="meta"></div>
+      <div class="btns">
+        <button class="btn pri" id="goSound"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5.2v13.6c0 .9 1 1.4 1.7.9l10.2-6.8c.6-.4.6-1.4 0-1.8L9.7 4.3C9 3.8 8 4.3 8 5.2z"/></svg>Putar dengan suara</button>
+        <button class="btn" id="goMute">Tanpa suara, teks saja</button>
+      </div>
+      <div class="vinfo"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M11 5 6 9H3v6h3l5 4z"/><path d="M15.5 8.5a5 5 0 0 1 0 7"/></svg><span id="vinfo">Memeriksa suara narasi…</span></div>
+      <div class="chips" id="chips"></div>
+    </div>
+  </div>
+
+  <aside class="drawer" id="drawer" aria-label="Daftar isi">
+    <header><b>Daftar isi</b><button class="ib" id="tocX" aria-label="Tutup daftar isi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M6 6l12 12M18 6 6 18"/></svg></button></header>
+    <div class="toc" id="toc"></div>
+  </aside>
+
+<style>
+.end .card{width:min(640px,100%)}
+.end h1{font-size:clamp(28px,5vw,38px)}
+.checks{list-style:none;margin:10px 0 6px;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:6px 18px}
+.checks li{display:flex;gap:9px;align-items:flex-start;font-size:15px;line-height:1.4}
+.checks li svg{flex:none;margin-top:1px}
+.small{font-size:13px!important;color:var(--mute)!important}
+.quiz{margin:18px 0 16px;padding:16px;border-radius:18px;background:rgba(255,255,255,.05);border:1px solid var(--line)}
+.quiz h2{margin:0 0 4px;font:700 20px Bricolage,Jakarta,sans-serif}
+.q{margin-top:14px}
+.q b{display:block;margin-bottom:8px;font-size:15.5px}
+.opts{display:flex;flex-wrap:wrap;gap:8px}
+.opts button{min-height:44px;padding:8px 14px;border-radius:14px;border:1px solid var(--line);background:rgba(255,255,255,.06);font-size:14.5px;font-weight:600;text-align:left}
+.opts button.ok{background:rgba(43,182,115,.25);border-color:var(--ok)}
+.opts button.no{background:rgba(217,58,52,.22);border-color:#d93a34}
+.fb{margin-top:6px;font-size:14px;color:#d6dff0;min-height:1.2em}
+</style>
+  <div class="layer end" id="end">
+    <div class="card">
+      <div class="kick"><span class="ch">Selesai</span></div>
+      <h1>Hasil uji coba: semua menu berjalan</h1>
+      <p class="small">Uji coba 18 Desember 2026 di heatalertforpregnancy.site.je, tampilan HP, dengan akun uji “Ibu Uji Coba” dan akun admin.</p>
+      <ul class="checks" id="checks"></ul>
+      <p class="small">Belum bisa diuji di peramban uji: GPS langsung (diganti pilih wilayah manual), notifikasi HP, unggah foto pada skrining foto, dan pengiriman jawaban pre-test, agar data penelitian tidak tercampur data uji.</p>
+      <div class="quiz">
+        <h2>Cek pemahaman</h2>
+        <p class="small" style="margin:0">Tiga pertanyaan singkat dari isi video.</p>
+        <div id="quiz"></div>
+      </div>
+      <div class="btns">
+        <button class="btn pri" id="replay"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M4 12a8 8 0 1 0 2.4-5.7M4 4v4h4"/></svg>Putar ulang</button>
+        <button class="btn" id="endToc">Pilih bab</button>
+        <button class="btn" id="endX">Tutup</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<script>
+{
+/* ---------- Naskah & adegan ----------
+   Koordinat penanda memakai ukuran tangkapan layar 500 x 900 piksel.
+   q: {at: nomor kalimat, img | box:[x,y,w,h] | tap:[x,y], l: label, d: jeda ms, z: zoom} */
+const CH = [
+  'Kenalan dengan website',
+  'Membuat akun & masuk',
+  'Dashboard, suhu & skrining',
+  'Kehamilan, edukasi & lainnya',
+  'Panel admin untuk bidan',
+  'Penutup'
+];
+const SC = [
+  {c:0, t:'Selamat datang', u:'/', im:'p01_hero',
+   tx:['Halo! Video ini memandu Anda memakai website Heat Alert for Pregnancy di HP.',
+       'Isinya: kenalan dengan website, cara membuat akun, semua menu untuk ibu hamil, dan panel admin bidan.'],
+   q:[{at:0, box:[14,420,472,100], l:'Heat Alert for Pregnancy'}, {at:1, tap:[107,824], l:'Mulai dari sini'}]},
+  {c:0, t:'Apa itu Heat Alert for Pregnancy?', u:'/', im:'p01_hero',
+   tx:['Heat Alert for Pregnancy adalah sistem peringatan dini cuaca panas untuk ibu hamil.',
+       'Isinya informasi panas wilayah dari BMKG, skrining risiko kehamilan, dan materi edukasi.',
+       'Website ini adalah tugas akhir Kelompok 1 Kebidanan Poltekkes Kemenkes Semarang, sekaligus sarana penelitian.'],
+   q:[{at:0, tap:[180,330], l:'Contoh peringatan panas'},
+      {at:1, box:[14,535,472,225], l:'BMKG, skrining, edukasi'},
+      {at:2, img:'p09_footer'}, {at:2, box:[14,636,472,222], l:'Tugas akhir Kelompok 1', d:300}]},
+  {c:0, t:'Lima tingkat panas', u:'/', im:'p04_levels_bahaya',
+   tx:['Suhu dan kelembapan dari BMKG digabung menjadi indeks panas, yaitu panas yang terasa di tubuh.',
+       'Ada lima tingkat: Aman, Waspada, Sangat Waspada, Bahaya, dan Sangat Bahaya.',
+       'Ketuk satu tingkat untuk melihat artinya dan saran untuk Ibu.'],
+   q:[{at:0, box:[14,258,472,170], l:'Indeks panas'},
+      {at:1, box:[14,455,472,325], l:'5 tingkat panas'},
+      {at:2, tap:[242,680], l:'Ketuk: Bahaya'}]},
+  {c:0, t:'Saran untuk tiap tingkat', u:'/', im:'p05_advice',
+   tx:['Misalnya pada tingkat Bahaya: tetap di ruangan sejuk, minum air teratur, dan tunda aktivitas berat.',
+       'Bila muncul pusing hebat, kram, atau gerakan janin berkurang, segera ke fasilitas kesehatan.'],
+   q:[{at:0, box:[20,168,446,328], l:'Yang perlu Ibu lakukan'},
+      {at:1, box:[38,388,412,80], l:'Kapan harus ke faskes'}]},
+  {c:0, t:'Semua fitur website', u:'/', im:'p06_features1',
+   tx:['Setelah membuat akun, Ibu bisa memakai semua fitur.',
+       'Ada cek suhu dan lokasi, skrining risiko tiap trimester, perhitungan usia kehamilan dari HPHT, dan materi edukasi.',
+       'Ada juga peta rumah sakit dan klinik terdekat, serta dashboard, notifikasi, dan profil.'],
+   q:[{at:0, box:[20,74,446,342], l:'Cek suhu & lokasi'},
+      {at:1, box:[18,440,450,460], l:'Skrining, HPHT, edukasi'},
+      {at:2, img:'p07_features2_steps'}, {at:2, box:[18,80,450,222], l:'RS terdekat, dashboard', d:300}]},
+  {c:0, t:'Mulai dalam empat langkah', u:'/', im:'p07_features2_steps',
+   tx:['Cara memulainya ada empat langkah.',
+       'Buat akun, lalu lengkapi profil dan HPHT.',
+       'Izinkan lokasi dan notifikasi, lalu lakukan skrining di setiap kunjungan kehamilan.'],
+   q:[{at:0, box:[14,395,472,62], l:'Empat langkah'},
+      {at:1, box:[18,478,450,358], l:'Langkah 1 dan 2'},
+      {at:2, img:'p08_steps34'}, {at:2, box:[18,72,450,350], l:'Langkah 3 dan 4', d:300}]},
+  {c:0, t:'Tema gelap & catatan penting', u:'/', im:'p02_hero_dark',
+   tx:['Tampilan bisa diganti ke tema gelap lewat tombol bulan di pojok kanan atas.',
+       'Di bagian bawah ada catatan penting: hasil skrining adalah alat bantu, bukan diagnosis.',
+       'Dalam keadaan darurat, hubungi 119.'],
+   q:[{at:0, tap:[324,36], l:'Tema gelap / terang', z:1.35},
+      {at:1, img:'p09_footer'}, {at:1, box:[14,438,472,80], l:'Alat bantu, bukan diagnosis', d:300}]},
+
+  {c:1, t:'Membuat akun baru', u:'/#daftar', im:'p01_hero',
+   tx:['Untuk mendaftar, ketuk tombol Buat akun di halaman depan.',
+       'Isi nama, email, dan nomor HP atau WhatsApp yang wajib diisi.',
+       'Buat kata sandi minimal delapan karakter, centang persetujuan data, lalu ketuk Buat akun.'],
+   q:[{at:0, tap:[107,824], l:'Buat akun gratis'},
+      {at:1, img:'p12_register_filled'}, {at:1, box:[22,305,456,302], l:'Nama, email, nomor HP', d:300},
+      {at:2, box:[22,632,456,174], l:'Kata sandi & persetujuan'}, {at:2, tap:[242,846], l:'Buat akun', d:2600}]},
+  {c:1, t:'Lengkapi data kehamilan', u:'/app.php', im:'u01_welcome',
+   tx:['Setelah akun dibuat, muncul jendela Selamat datang.',
+       'Isi tanggal lahir, kehamilan ke berapa, dan hari pertama haid terakhir atau HPHT, lalu ketuk Simpan.',
+       'Usia kehamilan dan trimester langsung dihitung otomatis.'],
+   q:[{at:0, box:[8,184,484,532], l:'Selamat datang, Ibu'},
+      {at:1, img:'u02_welcome_filled'}, {at:1, box:[28,316,430,272], l:'Tanggal lahir, kehamilan ke-, HPHT', d:300}, {at:1, tap:[408,672], l:'Simpan', d:3800},
+      {at:2, img:'u04_dash2'}, {at:2, box:[18,64,452,278], l:'19 minggu, trimester 2', d:300}]},
+  {c:1, t:'Masuk ke akun', u:'/#masuk', im:'p11_login',
+   tx:['Lain kali, ketuk Saya sudah punya akun untuk masuk.',
+       'Ketik email atau nomor HP, kata sandi, lalu ketuk Masuk.',
+       'Bila lupa kata sandi, hubungi bidan atau admin untuk mengatur ulang.'],
+   q:[{at:0, box:[2,385,496,92], l:'Masuk'},
+      {at:1, box:[22,556,456,174], l:'Email atau HP, kata sandi'}, {at:1, tap:[242,808], l:'Masuk', d:2400},
+      {at:2, box:[22,846,456,34], l:'Lupa kata sandi'}]},
+
+  {c:2, t:'Dashboard', u:'/app.php#/', im:'u03_dash1',
+   tx:['Inilah Dashboard, halaman utama setelah masuk.',
+       'Di bawah layar ada menu utama: Beranda, Suhu, Skrining, Edukasi, dan Lainnya.',
+       'Kartu di atas mengingatkan Ibu untuk mengaktifkan notifikasi HP dan lokasi.'],
+   q:[{at:0, box:[16,78,452,262], l:'Sapaan & tips panas'},
+      {at:1, box:[0,832,500,68], l:'Menu utama'},
+      {at:2, box:[16,362,452,146], l:'Notifikasi HP'}, {at:2, box:[16,524,452,300], l:'Lokasi', d:1500}]},
+  {c:2, t:'Kehamilan & catatan minum', u:'/app.php#/', im:'u04_dash2',
+   tx:['Kartu Kehamilan Ibu menampilkan usia kehamilan, trimester, ukuran janin, dan perkiraan tanggal lahir.',
+       'Di kartu Minum hari ini, ketuk Tambah segelas setiap kali Ibu minum.',
+       'Target minum naik otomatis saat cuaca panas.'],
+   q:[{at:0, box:[18,64,452,278], l:'Kehamilan Ibu'},
+      {at:1, box:[18,364,452,284], l:'Minum hari ini'}, {at:1, tap:[262,522], l:'Tambah segelas', d:1800, z:1.25}, {at:1, img:'u05_drink', d:2700},
+      {at:2, box:[136,424,154,52], l:'2 dari 10 gelas'}]},
+  {c:2, t:'Jadwal periksa & grafik', u:'/app.php#/', im:'u06_dash3',
+   tx:['Dashboard juga menampilkan jadwal periksa kehamilan, minimal enam kali selama hamil.',
+       'Grafik tekanan darah dan berat badan muncul setelah dua kali skrining.',
+       'Kartu Belajar menunjukkan kemajuan materi edukasi dan pre-test.'],
+   q:[{at:0, box:[16,196,452,304], l:'Periksa kehamilan'},
+      {at:1, box:[16,520,452,312], l:'Grafik perkembangan'},
+      {at:2, img:'u07_dash4'}, {at:2, box:[16,345,452,302], l:'Belajar', d:300}]},
+  {c:2, t:'Cek suhu & lokasi', u:'/app.php#/suhu', im:'u08_suhu_empty',
+   tx:['Buka menu Suhu untuk mengecek panas di sekitar Ibu.',
+       'Ketuk Aktifkan lokasi agar suhu diambil dari prakiraan BMKG untuk desa atau kelurahan terdekat.',
+       'Atau pilih wilayah secara manual, lalu ketuk Tampilkan suhu wilayah ini.'],
+   q:[{at:0, tap:[150,868], l:'Menu Suhu'},
+      {at:1, box:[16,326,452,300], l:'Panas di sekitar Ibu'}, {at:1, tap:[124,582], l:'Aktifkan lokasi', d:1600},
+      {at:2, img:'u09_suhu_manual'}, {at:2, box:[22,64,456,350], l:'Pilih wilayah manual', d:300}, {at:2, tap:[165,450], l:'Tampilkan suhu wilayah ini', d:2700}]},
+  {c:2, t:'Peringatan panas', u:'/app.php#/suhu', im:'u10_alert_popup',
+   tx:['Saat panas mencapai tingkat Waspada atau lebih, muncul peringatan seperti ini.',
+       'Isinya suhu yang terasa, risikonya bagi ibu hamil, dan anjuran minum.',
+       'Ibu bisa langsung mencatat minum, mengatur peringatan, atau mencari rumah sakit terdekat.'],
+   q:[{at:0, box:[8,14,484,264], l:'Peringatan: Sangat Waspada'},
+      {at:1, box:[26,292,446,400], l:'Penjelasan & anjuran'},
+      {at:2, box:[26,764,446,114], l:'Catat minum, atur, RS terdekat'}, {at:2, tap:[234,792], l:'Saya sudah minum segelas', d:2600}]},
+  {c:2, t:'Hasil cek suhu & prakiraan', u:'/app.php#/suhu', im:'u11_suhu_data',
+   tx:['Saat uji coba, Tembalang di Kota Semarang terasa 32 derajat, tingkat Sangat Waspada.',
+       'Di bawahnya ada prakiraan BMKG tiap tiga jam untuk tiga hari, lengkap dengan grafiknya.'],
+   q:[{at:0, box:[16,64,452,410], l:'Terasa 32°C, Sangat Waspada'},
+      {at:1, img:'u12_forecast'}, {at:1, box:[16,284,452,614], l:'Prakiraan BMKG tiap 3 jam', d:300}]},
+  {c:2, t:'Peta, saran & pengingat', u:'/app.php#/suhu', im:'u13_map_advice',
+   tx:['Peta menunjukkan titik acuan prakiraan, diikuti saran yang perlu Ibu lakukan.',
+       'Di bagian Peringatan dan pengingat, Ibu memilih seberapa sering peringatan dan pengingat minum muncul.'],
+   q:[{at:0, box:[28,70,430,342], l:'Peta lokasi'}, {at:0, box:[16,512,452,300], l:'Saran untuk Ibu', d:2300},
+      {at:1, img:'u14_reminders'}, {at:1, box:[16,418,452,412], l:'Interval peringatan & minum', d:300}]},
+  {c:2, t:'Skrining risiko', u:'/app.php#/skrining', im:'u15_skrining_empty',
+   tx:['Menu Skrining dipakai di setiap pemeriksaan kehamilan.',
+       'Ketuk Skrining baru, lalu pilih Formulir lengkap untuk mengisi angka hasil periksa, atau Skrining foto untuk mengunggah foto Buku KIA.'],
+   q:[{at:0, tap:[250,868], l:'Menu Skrining'},
+      {at:1, tap:[106,256], l:'Skrining baru'}, {at:1, img:'u16_skrining_choose', d:1000}, {at:1, box:[24,618,452,124], l:'Formulir lengkap', d:1300}, {at:1, box:[24,752,452,124], l:'Skrining foto', d:4200}]},
+  {c:2, t:'Mengisi formulir skrining', u:'/app.php#/skrining/baru', im:'u17_form1',
+   tx:['Formulir lengkap berisi berat dan tinggi badan, LiLA, tekanan darah, suhu, dan nadi.',
+       'Mulai trimester dua ada pemeriksaan janin, dan tombol Scan foto bisa mengisi angka dari foto catatan.',
+       'Lalu isi riwayat penyakit, keluhan, tanda bahaya, dan kebiasaan terpapar panas sehari-hari.'],
+   q:[{at:0, box:[16,298,452,398], l:'Data pemeriksaan'},
+      {at:1, img:'u18_form_janin'}, {at:1, box:[16,342,452,556], l:'Pemeriksaan janin', d:300}, {at:1, box:[38,748,410,80], l:'Taksiran berat janin otomatis', d:2000}, {at:1, tap:[97,463], l:'Scan foto', d:4200},
+      {at:2, img:'u19_form_paparan'}, {at:2, box:[16,60,452,690], l:'Paparan panas sehari-hari', d:300}]},
+  {c:2, t:'Hasil skrining', u:'/app.php#/skrining/baru', im:'u20_form_preview',
+   tx:['Perkiraan hasil langsung terlihat saat formulir diisi.',
+       'Ketuk Simpan hasil skrining, dan hasilnya muncul. Pada uji coba ini hasilnya Risiko rendah, semua dalam batas normal.'],
+   q:[{at:0, box:[16,62,452,94], l:'Perkiraan hasil'},
+      {at:1, tap:[242,622], l:'Simpan hasil skrining'}, {at:1, img:'u21_skrining_result', d:1100}, {at:1, box:[8,206,484,488], l:'Risiko rendah', d:1400}]},
+  {c:2, t:'Laporan skrining', u:'/app.php#/skrining/1', im:'u22_report1',
+   tx:['Laporan lengkap bisa dicetak atau disimpan sebagai PDF.',
+       'Isinya data ibu, hasil tiap pemeriksaan, paparan panas, serta temuan dan saran.'],
+   q:[{at:0, tap:[254,176], l:'Cetak / simpan PDF'},
+      {at:1, img:'u23_report2'}, {at:1, box:[36,172,414,246], l:'Kesimpulan risiko', d:300}, {at:1, box:[36,440,414,400], l:'Hasil pemeriksaan', d:2600}]},
+  {c:2, t:'Skrining foto & riwayat', u:'/app.php#/skrining/foto', im:'u24_skrining_foto',
+   tx:['Untuk catatan tulisan tangan, pilih Skrining foto dan cukup foto halaman Buku KIA.',
+       'Ambil foto atau pilih dari galeri. Bidan menilai risikonya, lalu Ibu menerima notifikasi hasilnya.',
+       'Semua skrining tersimpan per tanggal di riwayat dan dapat dibuka kembali.'],
+   q:[{at:0, box:[16,70,452,145], l:'Skrining foto'},
+      {at:1, img:'u25_skrining_foto2'}, {at:1, box:[38,128,410,258], l:'Ambil foto atau galeri', d:300},
+      {at:2, img:'u26_skrining_history'}, {at:2, box:[14,346,474,178], l:'Riwayat skrining', d:300}]},
+
+  {c:3, t:'HPHT & usia kehamilan', u:'/app.php#/hpht', im:'u27_hpht1',
+   tx:['Menu HPHT dan Kehamilan menghitung usia kehamilan dan perkiraan lahir dari HPHT atau hasil USG.',
+       'Ibu juga bisa melihat perkembangan janin setiap minggu dan jadwal periksa kehamilan.'],
+   q:[{at:0, box:[38,234,410,44], l:'Dari HPHT atau USG'}, {at:0, img:'u28_hpht2', d:3000}, {at:0, box:[16,62,452,292], l:'Usia kehamilan & HPL', d:3100},
+      {at:1, box:[16,374,452,236], l:'Janin minggu ini'}, {at:1, box:[16,646,452,254], l:'Jadwal periksa', d:2600}]},
+  {c:3, t:'Edukasi', u:'/app.php#/edukasi', im:'u29_edukasi1',
+   tx:['Menu Edukasi punya empat langkah: kerjakan pre-test, baca lima materi, kerjakan post-test, lalu beri penilaian website.',
+       'Materinya membahas perubahan iklim, perubahan tubuh saat hamil, serta dampak panas bagi ibu dan janin.'],
+   q:[{at:0, tap:[349,868], l:'Menu Edukasi'}, {at:0, box:[30,222,440,72], l:'Empat langkah belajar', d:1300},
+      {at:1, img:'u30_edukasi_materi'}, {at:1, box:[16,100,452,700], l:'Lima materi', d:300}]},
+  {c:3, t:'Materi interaktif', u:'/app.php#/edukasi/perubahan-iklim', im:'u31_materi1',
+   tx:['Setiap materi dilengkapi animasi dan latihan interaktif.',
+       'Contohnya, geser suhu dan kelembapan untuk melihat panas yang terasa di tubuh.',
+       'Suhu 35 derajat dengan kelembapan 70 persen terasa 50 derajat, sudah masuk tingkat Bahaya.'],
+   q:[{at:0, box:[16,578,452,250], l:'Animasi materi'},
+      {at:1, img:'u32_materi_slider'}, {at:1, box:[34,446,418,370], l:'Coba sendiri', d:300},
+      {at:2, img:'u33_materi_slider2'}, {at:2, tap:[314,515], l:'Suhu 35°C', d:200}, {at:2, box:[158,632,175,118], l:'Terasa 50°C, Bahaya', d:1300}]},
+  {c:3, t:'Pre-test', u:'/app.php#/edukasi/kuis/pre', im:'u34_pretest',
+   tx:['Pre-test pengetahuan berisi 20 pernyataan benar atau salah, dan hanya bisa dikerjakan sekali.',
+       'Ketuk Benar atau Salah, lalu lanjut ke pernyataan berikutnya. Post-test terbuka setelah semua materi dibaca.'],
+   q:[{at:0, box:[38,140,410,128], l:'20 pernyataan'},
+      {at:1, tap:[138,484], l:'Benar'}, {at:1, img:'u35_pretest_answer', d:800}, {at:1, tap:[373,589], l:'Berikutnya', d:2300}]},
+  {c:3, t:'RS & klinik terdekat', u:'/app.php#/faskes', im:'u36_faskes',
+   tx:['Menu Rumah Sakit dan Klinik Terdekat menampilkan fasilitas kesehatan di sekitar Ibu, bisa disaring per jenis.',
+       'Ketuk salah satu untuk melihat jarak, rute, dan navigasi. Tombol Darurat 119 selalu tersedia.'],
+   q:[{at:0, box:[8,140,484,42], l:'Saring jenis fasilitas'}, {at:0, box:[14,498,472,290], l:'Rekomendasi untuk Ibu', d:2900},
+      {at:1, tap:[250,735], l:'Rumah Bersalin Bhakti Ibu'}, {at:1, img:'u37_faskes_detail', d:900}, {at:1, box:[28,732,444,72], l:'Rute, navigasi, info', d:1300}, {at:1, tap:[77,541], l:'Darurat 119', d:4000}]},
+  {c:3, t:'Notifikasi', u:'/app.php#/notifikasi', im:'u39_notif_list',
+   tx:['Menu Notifikasi menyimpan semua peringatan panas, pengingat minum, hasil skrining, dan pesan bidan.',
+       'Ketuk Aktifkan agar notifikasi tetap muncul di HP walau website ditutup.'],
+   q:[{at:0, box:[16,60,452,598], l:'Riwayat notifikasi'},
+      {at:1, img:'u38_notif1'}, {at:1, tap:[242,392], l:'Aktifkan notifikasi HP', d:400}]},
+  {c:3, t:'Pengaturan notifikasi', u:'/app.php#/notifikasi/atur', im:'u40_notif_settings',
+   tx:['Di Pengaturan notifikasi, Ibu bisa mengatur bunyi, interval peringatan, jadwal notifikasi berikutnya, dan jam tenang.',
+       'Di iPhone, tambahkan website ke Layar Utama lewat Safari dulu, lalu aktifkan notifikasi dari ikon itu.'],
+   q:[{at:0, box:[16,483,452,360], l:'Bunyi notifikasi'}, {at:0, img:'u42_notif_other', d:3600}, {at:0, box:[16,60,452,445], l:'Jadwal berikutnya', d:3700},
+      {at:1, img:'u40_notif_settings'}, {at:1, tap:[196,419], l:'Aktifkan di perangkat ini', d:400}]},
+  {c:3, t:'Profil', u:'/app.php#/profil', im:'u43_profil1',
+   tx:['Menu Profil berisi data diri, riwayat kehamilan G P A, golongan darah, dan alamat.',
+       'Di sini Ibu juga bisa mengganti kata sandi, membaca kebijakan privasi, atau menghapus akun beserta semua datanya.'],
+   q:[{at:0, box:[16,186,452,520], l:'Profil Ibu'}, {at:0, img:'u44_profil_gpa', d:2800}, {at:0, box:[40,302,406,456], l:'Riwayat kehamilan G1 P0 A0', d:2900},
+      {at:1, img:'u46_profil_privasi'}, {at:1, box:[16,352,452,296], l:'Privasi data', d:300}, {at:1, tap:[173,603], l:'Hapus akun & semua data', d:3200}]},
+  {c:3, t:'Menu Lainnya', u:'/app.php#/profil', im:'u47_lainnya_menu',
+   tx:['Menu Lainnya berisi pintasan ke HPHT, rumah sakit terdekat, notifikasi, profil, ganti tema, dan tombol Keluar.'],
+   q:[{at:0, box:[2,520,496,376], l:'Menu Lainnya'}, {at:0, tap:[92,855], l:'Keluar', d:4600}]},
+
+  {c:4, t:'Masuk sebagai admin', u:'/#masuk', im:'a00_admin_login_email',
+   tx:['Sekarang kita masuk sebagai admin.',
+       'Admin memakai halaman Masuk yang sama, dengan email admin dan kata sandinya.',
+       'Website otomatis membuka panel pemantauan untuk bidan.'],
+   q:[{at:0, box:[2,385,496,92], l:'Masuk'},
+      {at:1, box:[22,556,456,76], l:'Email admin'}, {at:1, box:[22,650,456,80], l:'Kata sandi admin', d:1100}, {at:1, tap:[242,808], l:'Masuk', d:2700},
+      {at:2, img:'a01_overview1'}, {at:2, box:[14,70,472,180], l:'Panel pemantauan', d:300}]},
+  {c:4, t:'Ringkasan pemantauan', u:'/admin.php#/', im:'a01_overview1',
+   tx:['Menu Ringkasan menampilkan jumlah ibu terdaftar, ibu yang aktif, jumlah skrining, dan risiko tinggi.',
+       'Ada juga skrining foto yang menunggu dinilai, status notifikasi, dan panas di lokasi ibu.',
+       'Lalu sebaran trimester, rata-rata nilai pre-test dan post-test, dan pendaftar terbaru.'],
+   q:[{at:0, box:[16,272,452,250], l:'Statistik utama'},
+      {at:1, img:'a02_overview2'}, {at:1, box:[16,60,452,272], l:'Notifikasi', d:300}, {at:1, img:'a03_overview3', d:3200}, {at:1, box:[16,190,452,255], l:'Panas di lokasi ibu', d:3300},
+      {at:2, box:[16,463,452,195], l:'Usia kehamilan'}, {at:2, box:[16,676,452,224], l:'Rata-rata pre/post-test', d:1400}, {at:2, img:'a04_overview4', d:3400}, {at:2, box:[16,662,452,238], l:'Pendaftar terbaru, nama disamarkan', d:3500}]},
+  {c:4, t:'Delapan menu admin', u:'/admin.php#/', im:'a01_overview1',
+   tx:['Ketuk tombol menu di kanan atas untuk membuka delapan menu admin.',
+       'Isinya Ringkasan, Ibu hamil, Hasil skrining, Peta pemantauan, Notifikasi dan pesan, Pre-test dan post-test, Ekspor data, dan Pengaturan.'],
+   q:[{at:0, tap:[447,31], l:'Menu', z:1.3},
+      {at:1, img:'a05_menu'}, {at:1, box:[8,364,484,520], l:'8 menu admin', d:300}]},
+  {c:4, t:'Daftar ibu hamil', u:'/admin.php#/pengguna', im:'a19_users_search',
+   tx:['Di menu Ibu hamil, akun Ibu Uji Coba yang tadi kita buat sudah muncul.',
+       'Admin bisa mencari nama, email, atau nomor HP, menyaring menurut risiko, dan mengunduh data ke Excel.'],
+   q:[{at:0, box:[16,432,468,172], l:'Akun baru: Ibu Uji Coba'},
+      {at:1, box:[16,272,468,50], l:'Cari'}, {at:1, box:[16,332,468,84], l:'Saring menurut risiko', d:1600}, {at:1, tap:[94,227], l:'Unduh Excel', d:3600}]},
+  {c:4, t:'Detail seorang ibu', u:'/admin.php#/pengguna/9', im:'a20_user_detail',
+   tx:['Ketuk nama ibu untuk melihat detailnya: profil, skrining dengan grafik, paparan panas, catatan minum, notifikasi, dan kuis.',
+       'Admin juga bisa mengirim pesan, mengatur ulang kata sandi, menonaktifkan, atau menghapus akun.'],
+   q:[{at:0, box:[14,534,472,48], l:'Tab detail ibu'}, {at:0, img:'a21_user_skrining', d:3600}, {at:0, box:[16,612,452,288], l:'Grafik tekanan darah & berat badan', d:3700},
+      {at:1, img:'a20_user_detail'}, {at:1, box:[36,404,304,88], l:'Pesan, sandi, nonaktifkan, hapus', d:300}]},
+  {c:4, t:'Hasil skrining semua ibu', u:'/admin.php#/skrining', im:'a22_screenings_after',
+   tx:['Menu Hasil skrining menampilkan skrining dari seluruh ibu, lengkap dengan filter risiko, trimester, dan tanggal.',
+       'Skrining uji coba tadi tercatat di sini. Skrining foto yang perlu dinilai bidan ada di tab Perlu dinilai.'],
+   q:[{at:0, box:[14,328,472,172], l:'Filter'},
+      {at:1, box:[14,553,472,134], l:'Skrining uji coba'}, {at:1, tap:[165,295], l:'Perlu dinilai', d:2600}]},
+  {c:4, t:'Peta pemantauan', u:'/admin.php#/peta', im:'a08_map',
+   tx:['Peta pemantauan menunjukkan lokasi terakhir ibu saat mengecek suhu.',
+       'Warna lingkarnya menunjukkan tingkat panas di lokasi itu. Di video ini, penanda ibu disamarkan.'],
+   q:[{at:0, box:[16,210,452,684], l:'Peta pemantauan'},
+      {at:1, box:[28,742,154,142], l:'Warna tingkat panas'}]},
+  {c:4, t:'Notifikasi & pesan', u:'/admin.php#/notifikasi', im:'a09_notif1',
+   tx:['Menu Notifikasi dan pesan memantau peringatan yang terkirim dan pengirim terjadwalnya.',
+       'Bidan juga bisa mengirim pesan ke semua ibu atau ke ibu tertentu, misalnya jadwal posyandu.'],
+   q:[{at:0, box:[16,210,452,230], l:'Status notifikasi'}, {at:0, box:[16,460,452,440], l:'Pengirim terjadwal', d:2600},
+      {at:1, img:'a10_notif_message'}, {at:1, box:[16,100,452,598], l:'Kirim pesan ke ibu', d:300}, {at:1, tap:[114,654], l:'Kirim pesan', d:3600}]},
+  {c:4, t:'Pre-test & post-test', u:'/admin.php#/kuis', im:'a12_quiz1',
+   tx:['Menu Pre-test dan post-test menganalisis tiga kuesioner: pengetahuan, sikap, dan kelayakan website.',
+       'Hasilnya dilengkapi uji Wilcoxon, dan jawabannya bisa diunduh ke Excel untuk diolah di SPSS.'],
+   q:[{at:0, box:[14,562,472,50], l:'Tiga kuesioner'}, {at:0, box:[16,314,452,230], l:'Unduh hasil ke Excel', d:3000},
+      {at:1, img:'a13_quiz2'}, {at:1, box:[38,230,410,96], l:'Uji Wilcoxon', d:300}]},
+  {c:4, t:'Ekspor data', u:'/admin.php#/ekspor', im:'a14_export',
+   tx:['Menu Ekspor data mengunduh data ibu, skrining, riwayat panas, notifikasi, kuesioner, dan catatan minum dalam format Excel.'],
+   q:[{at:0, box:[16,210,452,240], l:'Data ibu hamil'}, {at:0, tap:[242,409], l:'Unduh Excel', d:2800}]},
+  {c:4, t:'Pengaturan', u:'/admin.php#/pengaturan', im:'a15_settings1',
+   tx:['Menu Pengaturan berisi identitas penelitian, nomor WhatsApp bidan, dan interval bawaan peringatan serta pengingat minum.',
+       'Di sini juga ada daftar akun admin, tombol tambah admin, dan ganti kata sandi.'],
+   q:[{at:0, box:[16,248,452,520], l:'Identitas & kontak bidan'}, {at:0, img:'a16_settings2', d:3900}, {at:0, box:[38,72,410,350], l:'Interval bawaan', d:4000},
+      {at:1, box:[16,516,452,384], l:'Akun admin, nama disamarkan'}]},
+  {c:4, t:'Keluar', u:'/admin.php#/pengaturan', im:'a18_logout_confirm',
+   tx:['Untuk keluar, buka menu lalu ketuk Keluar dan konfirmasi.'],
+   q:[{at:0, tap:[413,485], l:'Keluar', d:1200}]},
+
+  {c:5, t:'Selesai', u:'/', im:'p01_hero',
+   tx:['Hasil uji coba: pembuatan akun, login, semua menu ibu hamil, dan semua menu admin berjalan dengan baik.',
+       'Terima kasih telah menonton. Waspada panas, jaga Ibu dan janin!'],
+   q:[{at:0, box:[14,420,472,100], l:'Uji coba selesai'}, {at:1, tap:[180,330], l:'Waspada panas'}]}
+];
+
+const CHECKS = [
+  'Halaman depan, 5 tingkat panas, tema gelap',
+  'Buat akun baru dan lengkapi data kehamilan',
+  'Masuk sebagai ibu dan sebagai admin',
+  'Dashboard dan catatan minum',
+  'Cek suhu wilayah dari BMKG dan peringatan panas',
+  'Skrining formulir, hasil, dan laporan PDF',
+  'HPHT, edukasi interaktif, dan tampilan pre-test',
+  'Peta RS dan klinik terdekat',
+  'Notifikasi dan pengaturannya',
+  'Profil dan riwayat kehamilan G-P-A',
+  'Delapan menu admin',
+  'Akun dan skrining uji muncul di panel admin'
+];
+const QUIZ = [
+  {q:'Mulai tingkat apa peringatan panas dikirim ke ibu hamil (pengaturan bawaan)?',
+   o:['Aman','Waspada','Bahaya'], a:1, e:'Peringatan dimulai sejak tingkat Waspada, yaitu indeks panas 27 °C ke atas.'},
+  {q:'Ibu hanya punya catatan periksa tulisan tangan. Fitur apa yang dipakai?',
+   o:['Formulir lengkap','Skrining foto','Edukasi'], a:1, e:'Skrining foto: unggah foto Buku KIA, lalu bidan menilai risikonya.'},
+  {q:'Siapa yang bisa melihat data Ibu?',
+   o:['Semua pengguna website','Ibu sendiri dan bidan yang memantau','Siapa saja yang punya tautan'], a:1, e:'Begitu yang tertulis di website: data hanya untuk Ibu dan bidan yang memantau.'}
+];
+
+/* ---------- Ucapan ---------- */
+const ACR = [[/\bBMKG\b/g,'be em ka ge'],[/\bHPHT\b/g,'ha pe ha te'],[/\bHPL\b/g,'ha pe el'],[/\bTFU\b/g,'te ef u'],[/\bDJJ\b/g,'de je je'],
+  [/\bLiLA\b/g,'li la'],[/\bKIA\b/g,'ka i a'],[/\bPDF\b/g,'pe de ef'],[/\bSPSS\b/g,'es pe es es'],[/\bUSG\b/g,'u es ge'],[/\bG P A\b/g,'ge pe a'],
+  [/\bGPS\b/g,'ge pe es'],[/\bHP\b/g,'ha pe'],[/\b119\b/g,'seratus sembilan belas']];
+const say = s => ACR.reduce((t,[r,v]) => t.replace(r,v), s);
+const sayWeb = s => say(s).replace(/Heat Alert for Pregnancy/g,'Hit Alert for Pregnansi');
+const est = s => s.length / 15.5 + .3;          // detik pada kecepatan 1×
+const SCN = SC.map(s => s.tx.reduce((a,t) => a + est(t), 0) + .5);
+const TOTAL = SCN.reduce((a,b) => a + b, 0);
+
+/* ---------- DOM ---------- */
+const $ = id => document.getElementById(id);
+const root = document.documentElement, body = document.body;
+const imA = $('imA'), imB = $('imB'), cam = $('cam'), hs = $('hs'), ols = $('ols'), dim = $('dim');
+const S = {cur:0, k:-1, playing:false, rate:1, sound:true, seen:new Set(), img:null, act:[], timers:[], eng:null, t0:0, dur:1, started:false};
+
+/* tandai gambar tiap penanda */
+SC.forEach(sc => { let im = sc.im; sc.q.forEach(c => { if (c.img) im = c.img; else c.on = im; }); });
+
+/* ---------- Ukuran HP ---------- */
+function fit() {
+  const wide = innerWidth >= 860 && innerHeight >= 540;
+  body.classList.toggle('wide', wide);
+  const st = document.querySelector('.stage'), side = $('side');
+  const W = st.clientWidth, H = st.clientHeight;
+  const availH = wide ? H - 20 : H - side.offsetHeight - 14;
+  const availW = wide ? Math.min(470, W * .5) : W - 12;
+  let pw = Math.min(availW, availH / 1.88);
+  pw = Math.max(180, Math.floor(pw));
+  const b = Math.max(6, Math.round(pw * .03));
+  root.style.setProperty('--pw', pw + 'px');
+  root.style.setProperty('--b', b + 'px');
+  root.style.setProperty('--sc', ((pw - 2 * b) / 500).toFixed(4));
+}
+addEventListener('resize', fit);
+if (window.ResizeObserver) { const ro = new ResizeObserver(() => fit()); addEventListener('DOMContentLoaded', () => ro.observe($('side'))); setTimeout(() => ro.observe($('side')), 0); }
+
+/* ---------- Gambar ---------- */
+const cache = {};
+function load(n) { if (!cache[n]) { const i = new Image(); i.decoding = 'async'; i.src = 'img/' + n + '.webp'; cache[n] = i; } return cache[n]; }
+function preload(i) { [i, i + 1, i + 2].forEach(j => { const sc = SC[j]; if (!sc) return; load(sc.im); sc.q.forEach(c => c.img && load(c.img)); }); }
+let front = imA, back = imB;
+function setImg(n, instant) {
+  if (S.img === n) return;
+  S.img = n;
+  const src = 'img/' + n + '.webp';
+  if (instant || !front.getAttribute('src')) { front.src = src; back.classList.add('back'); front.classList.remove('back'); return; }
+  back.src = src;
+  const swap = () => { if (S.img !== n) return; back.classList.remove('back'); front.classList.add('back'); [front, back] = [back, front]; };
+  (back.decode ? back.decode() : Promise.resolve()).then(swap, swap);
+}
+
+/* ---------- Sorotan ---------- */
+function rr(x, y, w, h, r) { return `M${x+r} ${y}H${x+w-r}A${r} ${r} 0 0 1 ${x+w} ${y+r}V${y+h-r}A${r} ${r} 0 0 1 ${x+w-r} ${y+h}H${x+r}A${r} ${r} 0 0 1 ${x} ${y+h-r}V${y+r}A${r} ${r} 0 0 1 ${x+r} ${y}Z`; }
+function clearHL() { S.act = []; draw(); camTo(1); }
+function draw(dots) {
+  const boxes = S.act.filter(a => a.box);
+  if (boxes.length) {
+    dim.setAttribute('d', 'M0 0H500V900H0Z' + boxes.map(a => rr(...a.box, 18)).join(''));
+    dim.style.opacity = 1;
+  } else dim.style.opacity = 0;
+  ols.innerHTML = boxes.map(a => `<path class="ol" d="${rr(...a.box, 18)}"/>`).join('');
+  hs.innerHTML = '';
+  const placed = [];
+  S.act.forEach(a => {
+    if (a.tap) { const t = document.createElement('div'); t.className = 'tap'; t.style.left = a.tap[0] + 'px'; t.style.top = a.tap[1] + 'px'; hs.appendChild(t); }
+  });
+  S.act.forEach(a => { if (a.l) placeLabel(a, placed); });
+  const spots = [];
+  if (dots) dots.forEach((c, n) => {
+    const d = document.createElement('button'); d.className = 'dot'; d.textContent = n + 1; d.setAttribute('aria-label', c.l);
+    let [x, y] = c.tap || [c.box[0] + c.box[2] / 2, c.box[1] + Math.min(c.box[3] / 2, 60)];
+    for (let t = 0; t < 8 && spots.some(q => Math.hypot(q[0] - x, q[1] - y) < 52); t++) x = x + 54 > 476 ? x - 54 * (t + 1) : x + 54;
+    spots.push([x, y]);
+    d.style.left = x + 'px'; d.style.top = y + 'px';
+    d.onclick = e => { e.stopPropagation(); S.act = [c]; draw(dots); };
+    hs.appendChild(d);
+  });
+}
+function placeLabel(a, placed) {
+  const el = document.createElement('div'); el.className = 'lab'; el.textContent = a.l; hs.appendChild(el);
+  const w = el.offsetWidth, h = el.offsetHeight;
+  let cx, cand;
+  if (a.tap) {
+    const [x, y] = a.tap; cx = x;
+    cand = y < 640 ? [y + 46, y - 46 - h] : [y - 46 - h, y + 46];
+  } else {
+    const [x, y, bw, bh] = a.box; cx = x + bw / 2;
+    const below = y + bh + 12, above = y - 12 - h;
+    cand = below + h < 890 ? [below, above, y + 12] : [above, below, y + 12];
+  }
+  const left = Math.max(10, Math.min(490 - w, cx - w / 2));
+  const free = t => t >= 8 && t + h <= 892 && !placed.some(r => left < r.l + r.w + 6 && left + w + 6 > r.l && t < r.t + r.h + 6 && t + h + 6 > r.t);
+  let top = cand.find(free);
+  for (let n = 1; top === undefined && n < 8; n++) {
+    for (const c of cand) {
+      if (free(c - n * (h + 8))) { top = c - n * (h + 8); break; }
+      if (free(c + n * (h + 8))) { top = c + n * (h + 8); break; }
+    }
+  }
+  if (top === undefined) top = Math.max(8, Math.min(892 - h, cand[0]));
+  placed.push({l: left, t: top, w, h});
+  el.style.left = left + 'px';
+  el.style.top = top + 'px';
+}
+function camTo(z, x, y) {
+  if (z && z > 1) { cam.style.transformOrigin = `${x}px ${y}px`; cam.style.transform = `scale(${z})`; }
+  else cam.style.transform = '';
+}
+function apply(c) {
+  if (c.img) { setImg(c.img); S.act = []; camTo(1); draw(); return; }
+  S.act.push(c); draw();
+  if (c.z) { const [x, y] = c.tap || [c.box[0] + c.box[2] / 2, c.box[1] + c.box[3] / 2]; camTo(c.z, x, y); }
+}
+function clearTimers() { S.timers.forEach(clearTimeout); S.timers = []; }
+function runCues(i, k) {
+  const items = SC[i].q.filter(c => c.at === k);
+  if (!items.length) return;
+  clearTimers(); S.act = []; camTo(1); draw();
+  items.forEach(c => { if (c.d) S.timers.push(setTimeout(() => apply(c), c.d / S.rate)); else apply(c); });
+}
+function flushCues() {
+  const i = S.cur, k = S.k; if (k < 0) return;
+  const pend = SC[i].q.filter(c => c.at === k && c.d);
+  clearTimers();
+  pend.forEach(c => { if (!S.act.includes(c) && !(c.img && S.img === c.img)) apply(c); });
+}
+
+/* ---------- Teks & navigasi ---------- */
+const caps = $('caps');
+function showScene(i) {
+  S.cur = i; S.k = -1; clearTimers();
+  const sc = SC[i];
+  $('chap').textContent = 'Bab ' + (sc.c + 1) + ' · ' + CH[sc.c];
+  $('cnt').textContent = (i + 1) + ' / ' + SC.length;
+  $('stitle').textContent = sc.t;
+  $('upath').textContent = sc.u === '/' ? '' : sc.u;
+  caps.innerHTML = '';
+  sc.tx.forEach(t => { const p = document.createElement('p'); p.textContent = t; caps.appendChild(p); });
+  caps.firstChild.classList.add('on');
+  S.img = null; setImg(sc.im, !S.started); S.act = []; camTo(1); draw();
+  preload(i);
+  buildTL(); markToc();
+  fit();
+}
+function cue(i, k) {
+  $('wait').classList.remove('on');
+  if (i !== S.cur) showScene(i);
+  S.k = k;
+  [...caps.children].forEach((p, j) => p.classList.toggle('on', j === k));
+  runCues(i, k);
+  S.t0 = performance.now(); S.dur = est(SC[i].tx[k]) * 1000 / S.rate;
+}
+function sceneEnd(i) {
+  S.seen.add(i); markToc();
+  if (i === SC.length - 1) { setTimeout(finish, 900); return; }
+  if (S.eng === CT && !CT.noLines) return;
+  if (S.playing) setTimeout(() => {
+    if (!S.playing || S.cur !== i) return;
+    showScene(i + 1);
+    const e = pickEngine();
+    if (e !== S.eng) { S.eng && S.eng.stop(); S.eng = e; if (e === WS) WS.pick(); }
+    S.eng.start(i + 1, 0);
+  }, 450);
+}
+
+/* ---------- Mesin suara ---------- */
+const Timer = {
+  name:'teks', g:0,
+  start(i, k) { this.stop(); const g = this.g; this.run(i, k, g); },
+  run(i, k, g) {
+    if (g !== this.g) return;
+    if (k >= SC[i].tx.length) return sceneEnd(i);
+    this.i = i; this.k = k; cue(i, k);
+    this.h = setTimeout(() => this.run(i, k + 1, g), est(SC[i].tx[k]) * 1000 / S.rate);
+  },
+  pause() { this.stop(); }, resume() { this.start(this.i ?? S.cur, this.k ?? 0); },
+  stop() { this.g++; clearTimeout(this.h); }, rate() {}
+};
+const WS = {
+  name:'web', g:0, voice:null, ok:'speechSynthesis' in window && typeof SpeechSynthesisUtterance !== 'undefined',
+  pick() {
+    if (!this.ok) return null;
+    const vs = speechSynthesis.getVoices() || [];
+    const idv = vs.filter(v => /^(id|in)([-_]|$)/i.test(v.lang) || /indones/i.test(v.name));
+    const sc = v => (/google/i.test(v.name) ? 4 : 0) + (/natural|online|neural|premium|enhanced/i.test(v.name) ? 3 : 0) + (/damayanti/i.test(v.name) ? 2 : 0);
+    idv.sort((a, b) => sc(b) - sc(a));
+    this.voice = idv[0] || null;
+    return this.voice;
+  },
+  start(i, k) {
+    const busy = speechSynthesis.speaking || speechSynthesis.pending;
+    this.stop(); const g = this.g;
+    if (busy) setTimeout(() => this.run(i, k, g), 90); else this.run(i, k, g);
+  },
+  run(i, k, g) {
+    if (g !== this.g) return;
+    if (k >= SC[i].tx.length) return sceneEnd(i);
+    this.i = i; this.k = k; cue(i, k);
+    const s = SC[i].tx[k];
+    const u = new SpeechSynthesisUtterance(sayWeb(s));
+    u.lang = 'id-ID'; if (this.voice) u.voice = this.voice; u.rate = S.rate;
+    let done = false;
+    const t0 = performance.now(), full = est(s) * 1000 / S.rate;
+    const fin = () => {
+      if (done) return; done = true; clearTimeout(this.wd);
+      if (g !== this.g) return;
+      const el = performance.now() - t0, mute = el < full * .3;
+      this.fast = mute ? (this.fast || 0) + 1 : 0;
+      if (this.fast === 3) note('Suara perangkat tidak keluar di sini; subtitle tetap berjalan. Pilih \u201cTanpa suara\u201d bila ingin teks saja.');
+      setTimeout(() => this.run(i, k + 1, g), mute ? full - el : 160);
+    };
+    u.onend = fin;
+    u.onerror = e => { if (e && (e.error === 'interrupted' || e.error === 'canceled')) return; fin(); };
+    this.wd = setTimeout(fin, est(s) * 2400 / S.rate + 4000);
+    try { speechSynthesis.speak(u); } catch (e) { fin(); }
+  },
+  pause() { this.stop(); }, resume() { this.start(this.i ?? S.cur, this.k ?? 0); },
+  stop() { this.g++; clearTimeout(this.wd); try { speechSynthesis.cancel(); } catch (e) {} }, rate() {}
+};
+const CT = {
+  name:'claude', t:null, g:0, q:-1, voice:'airy', noLines:false, saw:false,
+  init(t) {
+    this.t = t;
+    try { t.onLine(({id}) => this.line(id)); } catch (e) {}
+    try { t.onState(({state, reason}) => this.state(state, reason)); } catch (e) {}
+  },
+  lines(i, k) {
+    return SC[i].tx.slice(k).map((s, j) => {
+      return {text: say(s), voice: this.voice, language: 'id', rate: S.rate, id: this.g + '.' + i + '.' + (k + j)};
+    });
+  },
+  start(i, k) {
+    this.g++; const g = this.g;
+    this.own = performance.now();
+    try { this.t.stop(); } catch (e) {}
+    this.q = i; this.i = i; this.k = k; this.saw = false;
+    $('wait').classList.add('on');
+    if (this.noLines) return this.seq(i, k, g);
+    this.call(i, k, g, true);
+  },
+  seq(i, k, g) {
+    if (g !== this.g) return;
+    if (k >= SC[i].tx.length) return sceneEnd(i);
+    this.i = i; this.k = k; cue(i, k);
+    let p;
+    const t0 = performance.now(), full = est(SC[i].tx[k]) * 1000 / S.rate;
+    try { p = this.t.speak(say(SC[i].tx[k]), {voice: this.voice, language: 'id', rate: S.rate}); } catch (e) { p = Promise.reject(e); }
+    Promise.resolve(p).then(() => { if (g !== this.g) return; const el = performance.now() - t0; setTimeout(() => this.seq(i, k + 1, g), el < full * .3 ? full - el : 120); }, e => { if (g === this.g) this.fail(e, i, k, g); });
+  },
+  call(i, k, g, first) {
+    let p;
+    try { p = first ? this.t.speak(this.lines(i, k)) : this.t.add(this.lines(i, k)); } catch (e) { p = Promise.reject(e); }
+    Promise.resolve(p).then(() => { if (g !== this.g) return; if (!this.saw) this.noLines = true; sceneEnd(i); }, e => { if (g === this.g) this.fail(e, i, k, g); });
+  },
+  line(id) {
+    this.saw = true;
+    const [g, i, k] = String(id).split('.').map(Number);
+    if (g !== this.g || !SC[i]) return;
+    this.i = i; this.k = k; cue(i, k);
+    if (k === SC[i].tx.length - 1 && this.q === i && i + 1 < SC.length && S.playing) { this.q = i + 1; this.call(i + 1, 0, g, false); }
+  },
+  state(st, why) {
+    if (st === 'speaking') $('wait').classList.remove('on');
+    if (performance.now() - (this.own || 0) < 1200) return;
+    if (st === 'idle' && why === 'viewer_stopped') { this.stale = true; if (S.playing && S.eng === this) { this.g++; setPlaying(false); flushCues(); } }
+    if (st === 'idle' && why === 'time_limit') this.stale = true;
+  },
+  fail(e, i, k, g) {
+    setTimeout(() => {
+      if (g !== this.g || S.eng !== this) return;
+      const code = String((e && e.code) || '');
+      if (code === 'rate_limited' || code === 'busy') { setTimeout(() => { if (g === this.g && S.playing && S.eng === this) this.start(this.i ?? i, this.k ?? k); }, 2500); return; }
+      if (/stop|interrupt|cancel|abort/i.test(code)) { this.g++; this.stale = true; if (S.playing) { setPlaying(false); flushCues(); } return; }
+      if (!S.playing) return;
+      note(code === 'not_granted' ? 'Suara Claude dimatikan di akun ini, narasi beralih ke suara perangkat.' : 'Suara Claude tidak tersedia saat ini, narasi beralih ke suara perangkat.');
+      CT.off = true; S.eng = pickEngine(); if (S.eng === WS) WS.pick(); S.eng.start(this.i ?? i, this.k ?? k);
+    }, 200);
+  },
+  pause() { try { this.t.pause(); } catch (e) { this.g++; } },
+  resume() { if (this.stale) { this.stale = false; return this.start(this.i ?? S.cur, this.k ?? 0); } try { this.t.resume(); } catch (e) { this.start(this.i ?? S.cur, this.k ?? 0); } },
+  stop() { this.g++; this.own = performance.now(); try { this.t.stop(); } catch (e) {} },
+  rate(r) { try { this.t.setRate(r); } catch (e) {} }
+};
+function pickEngine() {
+  if (!S.sound) return Timer;
+  if (CT.t && !CT.off) return CT;
+  if (WS.ok) return WS;
+  return Timer;
+}
+function note(t) { const n = $('note'); n.textContent = t; n.classList.toggle('on', !!t); }
+
+/* Claude TTS bila tersedia; jika tidak, suara perangkat */
+let claudeAsked = false, claudeWait = null;
+function askClaude() {
+  if (claudeAsked) return; claudeAsked = true;
+  try {
+    const u = window.claude && window.claude.use && window.claude.use('tts');
+    if (u && u.then) claudeWait = u.then(t => { claudeWait = null; if (t) CT.init(t); voiceInfo(); }, () => { claudeWait = null; voiceInfo(); });
+  } catch (e) {}
+}
+function unlockWS() {
+  try { if (WS.ok && !speechSynthesis.speaking) { const u = new SpeechSynthesisUtterance(' '); u.volume = 0; speechSynthesis.speak(u); } } catch (e) {}
+}
+function voiceInfo() {
+  let t;
+  if (CT.t && !CT.off) t = 'Narasi memakai suara Claude dalam Bahasa Indonesia.';
+  else if (claudeWait) t = 'Menyiapkan suara narasi…';
+  else if (WS.ok) {
+    const v = WS.pick();
+    t = v ? 'Narasi memakai suara perangkat: ' + v.name + '.' : 'Suara Bahasa Indonesia belum terpasang di perangkat ini. Narasi tetap dicoba; bila terdengar aneh, pilih “Tanpa suara”.';
+  } else t = 'Perangkat ini tidak mendukung suara narasi. Subtitle tetap berjalan; coba buka di Chrome atau Safari.';
+  $('vinfo').textContent = t;
+}
+if (WS.ok) { try { speechSynthesis.onvoiceschanged = () => voiceInfo(); } catch (e) {} }
+
+/* ---------- Putar / jeda ---------- */
+function setPlaying(p) {
+  S.playing = p;
+  $('icPlay').style.display = p ? 'none' : '';
+  $('icPause').style.display = p ? '' : 'none';
+  $('bPlay').setAttribute('aria-label', p ? 'Jeda' : 'Putar');
+  $('hint').classList.toggle('on', !p && S.started && !$('end').classList.contains('on'));
+  if (!p) explore(); else draw();
+}
+function explore() {
+  if (!S.started) return;
+  const sc = SC[S.cur];
+  const dots = sc.q.filter(c => !c.img && c.on === S.img && c.l);
+  S.act = []; camTo(1);
+  draw(dots);
+}
+function play() {
+  if (!S.started) return start(true);
+  $('end').classList.remove('on');
+  S.eng = S.eng || pickEngine();
+  setPlaying(true);
+  if (S.k < 0) S.eng.start(S.cur, 0);
+  else { S.eng.resume(); if (S.eng === CT) restore(); }
+}
+function restore() {
+  const k = S.k; if (k < 0) return;
+  S.act = []; camTo(1);
+  SC[S.cur].q.filter(c => c.at === k).forEach(apply);
+  draw();
+}
+function pause() {
+  if (!S.playing) return;
+  $('wait').classList.remove('on');
+  S.eng && S.eng.pause();
+  flushCues();
+  setPlaying(false);
+}
+function jump(i, keepPlaying) {
+  i = Math.max(0, Math.min(SC.length - 1, i));
+  S.eng && S.eng.stop();
+  $('end').classList.remove('on');
+  showScene(i);
+  if (keepPlaying) { S.eng = pickEngine(); setPlaying(true); S.eng.start(i, 0); }
+  else { setPlaying(false); }
+}
+function start(withSound) {
+  S.sound = withSound; sndIcon();
+  S.started = true;
+  $('cover').classList.remove('on');
+  S.eng && S.eng.stop(); S.eng = null;
+  setPlaying(true);
+  const go = () => {
+    if (!S.playing || S.eng) return;
+    S.eng = pickEngine();
+    if (S.eng === WS) WS.pick();
+    S.eng.start(S.cur, 0);
+  };
+  if (withSound && claudeWait) {
+    unlockWS();
+    $('wait').classList.add('on');
+    Promise.race([claudeWait, new Promise(r => setTimeout(r, 2500))]).then(go);
+  } else go();
+}
+function finish() {
+  S.eng && S.eng.stop();
+  setPlaying(false);
+  $('hint').classList.remove('on');
+  $('end').classList.add('on');
+}
+
+/* ---------- Garis waktu ---------- */
+const tl = $('tl');
+function buildTL() {
+  if (!tl.children.length) {
+    SC.forEach((sc, i) => {
+      const s = document.createElement('div');
+      s.className = 'seg' + (i && sc.c !== SC[i - 1].c ? ' gap' : '');
+      s.style.flexGrow = SCN[i].toFixed(2);
+      s.title = (i + 1) + '. ' + sc.t;
+      s.appendChild(document.createElement('i'));
+      tl.appendChild(s);
+    });
+  }
+  [...tl.children].forEach((s, i) => { s.classList.toggle('cur', i === S.cur); s.firstChild.style.width = i < S.cur ? '100%' : (i > S.cur ? '0' : s.firstChild.style.width); });
+  let done = 0; for (let j = 0; j < S.cur; j++) done += SCN[j];
+  $('tm').textContent = mmss(done / S.rate) + ' / ' + mmss(TOTAL / S.rate);
+}
+function mmss(s) { s = Math.round(s); return Math.floor(s / 60) + ':' + String(s % 60).padStart(2, '0'); }
+function tick() {
+  const seg = tl.children[S.cur];
+  if (seg && S.k >= 0 && S.k < SC[S.cur].tx.length) {
+    const n = SC[S.cur].tx.length;
+    let f = 0;
+    for (let j = 0; j < S.k; j++) f += est(SC[S.cur].tx[j]);
+    const part = S.playing ? Math.min(.97, (performance.now() - S.t0) / S.dur) : 1;
+    f += est(SC[S.cur].tx[S.k]) * (S.playing ? part : 0);
+    seg.firstChild.style.width = Math.min(100, f / (SCN[S.cur] - .5) * 100) + '%';
+  }
+  requestAnimationFrame(tick);
+}
+tl.addEventListener('click', e => {
+  const seg = e.target.closest('.seg'); if (!seg) return;
+  jump([...tl.children].indexOf(seg), S.playing || S.started);
+});
+tl.addEventListener('keydown', e => { if (e.key === 'ArrowRight') jump(S.cur + 1, S.playing); if (e.key === 'ArrowLeft') jump(S.cur - 1, S.playing); });
+
+/* ---------- Daftar isi ---------- */
+const toc = $('toc');
+function buildToc() {
+  let h = '';
+  CH.forEach((c, ci) => {
+    h += `<h3>Bab ${ci + 1} · ${c}</h3>`;
+    SC.forEach((sc, i) => { if (sc.c === ci) h += `<button data-i="${i}"><span class="n">${i + 1}</span><span>${sc.t}</span></button>`; });
+  });
+  toc.innerHTML = h;
+  $('chips').innerHTML = CH.map((c, ci) => `<button data-c="${ci}">Bab ${ci + 1}: ${c}</button>`).join('');
+}
+function markToc() { toc.querySelectorAll('button').forEach(b => { const i = +b.dataset.i; b.classList.toggle('cur', i === S.cur); b.classList.toggle('seen', S.seen.has(i)); }); }
+toc.addEventListener('click', e => {
+  const b = e.target.closest('button'); if (!b) return;
+  $('drawer').classList.remove('on');
+  const i = +b.dataset.i;
+  if (!S.started) { S.cur = i; showScene(i); start(true); } else jump(i, true);
+});
+$('chips').addEventListener('click', e => {
+  const b = e.target.closest('button'); if (!b) return;
+  const i = SC.findIndex(s => s.c === +b.dataset.c);
+  S.cur = i; showScene(i); start(true);
+});
+$('bToc').onclick = () => $('drawer').classList.toggle('on');
+$('tocX').onclick = () => $('drawer').classList.remove('on');
+
+/* ---------- Tombol ---------- */
+$('bPlay').onclick = () => S.playing ? pause() : play();
+$('bPrev').onclick = () => jump(S.k > 0 && !S.playing ? S.cur : S.cur - 1, S.playing);
+$('bNext').onclick = () => jump(S.cur + 1, S.playing);
+$('goSound').onclick = () => start(true);
+$('goMute').onclick = () => start(false);
+function sndIcon() { $('wv').style.display = S.sound ? '' : 'none'; $('mx').style.display = S.sound ? 'none' : ''; $('bSnd').setAttribute('aria-label', S.sound ? 'Matikan suara' : 'Nyalakan suara'); }
+$('bSnd').onclick = () => {
+  S.sound = !S.sound; sndIcon();
+  const was = S.playing, k = Math.max(0, S.k);
+  S.eng && S.eng.stop();
+  S.eng = pickEngine();
+  if (S.eng === WS) WS.pick();
+  if (was) S.eng.start(S.cur, k);
+};
+const RATES = [1, 1.15, 1.3, .85];
+$('bRate').onclick = () => {
+  S.rate = RATES[(RATES.indexOf(S.rate) + 1) % RATES.length];
+  $('bRate').textContent = String(S.rate).replace('.', ',') + '×';
+  if (S.eng) S.eng.rate(S.rate);
+  buildTL();
+};
+$('bFs').onclick = () => {
+  const el = document.documentElement;
+  try {
+    if (document.fullscreenElement || document.webkitFullscreenElement) (document.exitFullscreen || document.webkitExitFullscreen).call(document);
+    else { const r = (el.requestFullscreen || el.webkitRequestFullscreen); r && Promise.resolve(r.call(el)).catch(() => {}); }
+  } catch (e) {}
+};
+$('replay').onclick = () => { $('end').classList.remove('on'); S.seen.clear(); jump(0, true); };
+$('endToc').onclick = () => { $('end').classList.remove('on'); $('drawer').classList.add('on'); };
+$('endX').onclick = () => { $('end').classList.remove('on'); };
+$('phone').addEventListener('click', e => { if (!S.started || e.target.closest('.dot')) return; S.playing ? pause() : play(); });
+addEventListener('keydown', e => {
+  if (e.target.closest && e.target.closest('input,textarea,select')) return;
+  if (e.key === ' ' || e.key === 'k') { e.preventDefault(); if (!S.started) start(true); else S.playing ? pause() : play(); }
+  else if (e.key === 'ArrowRight' && S.started) jump(S.cur + 1, S.playing);
+  else if (e.key === 'ArrowLeft' && S.started) jump(S.cur - 1, S.playing);
+  else if (e.key === 'm') $('bSnd').click();
+  else if (e.key === 'f') $('bFs').click();
+  else if (e.key === 'Escape') { $('drawer').classList.remove('on'); }
+});
+document.addEventListener('visibilitychange', () => { if (document.hidden && S.playing && S.eng !== CT) pause(); });
+
+/* ---------- Kartu akhir & kuis ---------- */
+const ICON_OK = '<svg width="20" height="20" viewBox="0 0 24 24"><circle cx="12" cy="12" r="11" fill="#2bb673"/><path d="M7 12.5l3.2 3.2L17 9" fill="none" stroke="#06210f" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>';
+$('checks').innerHTML = CHECKS.map(c => `<li>${ICON_OK}<span>${c}</span></li>`).join('');
+$('quiz').innerHTML = QUIZ.map((q, i) => `<div class="q"><b>${i + 1}. ${q.q}</b><div class="opts">${q.o.map((o, j) => `<button data-q="${i}" data-o="${j}">${o}</button>`).join('')}</div><div class="fb" id="fb${i}"></div></div>`).join('');
+$('quiz').addEventListener('click', e => {
+  const b = e.target.closest('button'); if (!b) return;
+  const q = QUIZ[+b.dataset.q], ok = +b.dataset.o === q.a;
+  b.parentNode.querySelectorAll('button').forEach(x => x.classList.remove('ok', 'no'));
+  b.classList.add(ok ? 'ok' : 'no');
+  if (!ok) b.parentNode.children[q.a].classList.add('ok');
+  $('fb' + b.dataset.q).textContent = (ok ? 'Benar. ' : 'Belum tepat. ') + q.e;
+});
+
+/* ---------- Mulai ---------- */
+$('meta').innerHTML = [`± ${Math.round(TOTAL / 60)} menit`, `${CH.length} bab`, `${SC.length} adegan`, 'Subtitle'].map(t => `<span>${t}</span>`).join('');
+buildToc();
+showScene(0);
+fit();
+askClaude();
+voiceInfo();
+requestAnimationFrame(tick);
+window.__SC = SC;
+window.__pause = () => setPlaying(false);
+window.__end = () => finish();
+window.__dbg = (i, k) => { S.started = true; $('cover').classList.remove('on'); showScene(i); for (let j = 0; j <= k; j++) { S.k = j; [...caps.children].forEach((p, x) => p.classList.toggle('on', x === j)); const its = SC[i].q.filter(c => c.at === j); if (its.length) { S.act = []; camTo(1); its.forEach(apply); } } };
+}
+</script>
+</body>
+</html>
